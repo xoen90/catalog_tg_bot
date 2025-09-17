@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Тёплый салат с цыплёнком и арахисовым соусом",
+    "description": "с микс-салатом, зеленью, киноа и булгуром 315₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-zlkrumespv-A-wNeQ1fdo0YsRmd04gd0.jpg"
+  },
+  {
+    "name": "Салат с авокадо, зелеными яблоками и соусом васаби",
+    "description": "с микс-салатом, сельдереем, свежим огурцом и редисом 245₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc--wjriqabmx-EjfqLmLrc86w6s96YH5hq.jpg"
+  },
+  {
+    "name": "Тайский салат с креветками и ананасом",
+    "description": "с микс-салатом, авокадо, томатами и тайским соусом 343₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-uppkxddrri-K1ct5crOnSu_1LbUbWuWL.jpg"
+  },
+  {
+    "name": "Салат с говядиной, авокадо и луковым дрессингом",
+    "description": "с микс-салатом, томатами, зеленью и луком фри 392₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-fof--jahsd-0DBKNBGDScmP26BWsck8_.jpg"
+  },
+  {
+    "name": "Салат с обожженным лососем и горчичным карри",
+    "description": "с микс-салатом, красным луком, томатами и картофелем 406₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-qwgwvteaes-ggxy3qKzno9VGE4rdQDxf.jpg"
+  },
+  {
+    "name": "Поке с креветкой",
+    "description": "рис, креветки, ананасы кимчи, авокадо, томаты, манго, чука, тайский соус 413₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-nryljmhxhl-jWxlOhBYiWa8MixvFYV7H.jpg"
+  },
+  {
+    "name": "Поке с тунцом",
+    "description": "рис, тунец, огурцы в тамариндовом маринаде, кукуруза, авокадо, чука, манго, луковый дрессинг 399₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-kotdxjzjnv-xGlV4G2ajBOaTbbw8mbf7.jpg"
+  },
+  {
+    "name": "Поке с лососем и мандарином",
+    "description": "рис, огурец, вяленые томаты, авокадо, мандарин, чука, ореховый соус 434₽ с 11:00 до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zfmcmfyexc-gyefggule--LLhMWJA6x9L-iTG-MnKf4.jpg"
+  }
+]

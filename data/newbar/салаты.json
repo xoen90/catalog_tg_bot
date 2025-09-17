@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Цезарь с курицей",
+    "description": "с микс-салатом, шпинатом, розовыми томатами, пармезаном и гренками 315₽ до 16:00 ежедневно",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npgbhhpmvt-owtxmokcqf-Ju9gIpKhEzwDZ6pQTyds7.jpg"
+  },
+  {
+    "name": "Овощной салат с черри и авокадо",
+    "description": "со шпинатом, соком лайма и оливковым маслом 245₽ до 16:00 ежедневно",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npgbhhpmvt-q-hgjnyzov-5xsQCUdvQ6XKuD_yMmEFi.jpg"
+  },
+  {
+    "name": "Салат с хрустящими баклажанами",
+    "description": "баклажаны, томаты, микс-салат, плавленый сливочный сыр, кунжут, тайский соус",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-lnbbdgbvvx-zqhriidtjo-sUMVQpQngrg0LuSQOzpC8.jpg"
+  },
+  {
+    "name": "Салат с говядиной",
+    "description": "с салатом айсберг, болгарским перцем, бэби картофелем, огурцом 385₽ до 16:00 ежедневно",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npgbhhpmvt-czrjffwmew-l2ME4aYvoKmbYXvXRU78E.jpg"
+  },
+  {
+    "name": "Салат с креветками",
+    "description": "с салатом айсберг, авокадо, апельсином, розовыми томатами, сыром пармезан 350₽ до 16:00 ежедневно",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npgbhhpmvt-ateb-oipne-j2j1tKUN0fTnPucIKrPoE.jpg"
+  },
+  {
+    "name": "С лососем и сыром халуми",
+    "description": "с салатом айсберг, с розовыми томатами, авокадо и трюфельным медом 413₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npgbhhpmvt-qeadhzr--p-C4gxE1a4oa_i0LmD9UdY8.jpg"
+  }
+]

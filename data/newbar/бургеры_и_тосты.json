@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Чизбургер",
+    "description": "Добавить котлету – 100₽ С котлетой из говядины, красным луком, корнишонами, салатом айсберг, сыром чеддер 294₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-ggmikcu-vd-kg1kcPL1WL5JZSwm7jRkH.jpg"
+  },
+  {
+    "name": "Классический",
+    "description": "бриошь, котлета из мраморной говядины, айсберг, томаты, красный лук, бекон, чeддep 427₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-w-lbfzhhtw-v3O5MDy-iwNZvUyPCQ_LQ.jpg"
+  },
+  {
+    "name": "Чикен Чиз",
+    "description": "бриошь, куриное филе и моцарелла в панировке, айсберг, огурцы, томаты, чеддер, чесночный и медово-горчичный соус 371₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd--iqfthgcit-QG2D52tdvei45xxRU073i.jpg"
+  },
+  {
+    "name": "С хрустящими креветками",
+    "description": "бриошь, креветки темпура, айсберг, корнишоны, томаты, красный лук, чеддер, соус тайский, соус шичими 371₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-xklblgczzz-A5m9h0QcLG9OcOQBpRy1Z.jpg"
+  },
+  {
+    "name": "Особенный чизбургер",
+    "description": "бриошь, котлета из мраморный говядины, кетчуп, дижонская горчица, корнишоны, красный лук, чеддер 455₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-sjqgwhlxtj-GgadzQZbWZvlrXNp5i6dd.jpg"
+  },
+  {
+    "name": "Бургер с курицей и бататом",
+    "description": "бриошь, куриное филе в кляре, бекон, красный лук, томаты, микс салат, соус манго-чили, гуакамоле 378₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-fpypdncziv-LsAInvESF5L8DuMB-07Pg.jpg"
+  },
+  {
+    "name": "С сыром халуми",
+    "description": "бриошь, котлета из мраморной говядины, сыр халуми, коул слоу, красный лук, чеддер, орегано, трюфельный мёд 385₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-lweorjthu--Lw0Ivy5He2vBONw3Vtn_w.jpg"
+  },
+  {
+    "name": "С манго и томатами",
+    "description": "бриошь, котлета из мраморной говядины, красный лук, манго, томаты, базилик, бекон, моцарелла, соус BBQ, соус маракуйя, обжаренный лук 420₽ ежедневно...",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-teecffmvho-mA2y8Z6fZ0aZAe1UzTxqd.jpg"
+  },
+  {
+    "name": "Бургер с копчёной вишней",
+    "description": "бриошь, котлета из мраморной говядины, салат коул-слоу, томаты, соус барбекю, розмарин 385₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-ookbcoivpc-ykTM3upsXtXi55ha2Buka.jpg"
+  },
+  {
+    "name": "Грибной",
+    "description": "бриошь, картофельный хашбраун, котлета из мраморной говядины, коул-слоу, корнишоны, чeддeр 427₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-ziybzr-gli-Fq0HVUFUsgNZ5ohpjGHIt.jpg"
+  },
+  {
+    "name": "С творожным сыром",
+    "description": "бриошь, котлета из мраморной говядины, красный лук, томаты, свежий огурец, греческий зелёный соус, микс салат, творожный сыр 420₽ до 16:00 ежедневно",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-zlvgycjuyd-cjsynitgmf-PhWFaR4KQV7G6537eYeRV.jpg"
+  },
+  {
+    "name": "Тост с курицей кацу",
+    "description": "с моцареллой, чесночным соусом и терияки 315₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-flrwmiotai-dcxqaccgbu-7H5qfR9OgL6wmfZXhwD_P.jpg"
+  },
+  {
+    "name": "Тост с креветками",
+    "description": "с соусом шичими 315₽ ежедневно до 16:00",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-flrwmiotai-rtsysiycbf-IrN1N9nb8iQ8naQ46JLdM.jpg"
+  }
+]

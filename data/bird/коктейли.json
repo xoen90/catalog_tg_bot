@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Кассис Бёрд",
+    "description": "бурбон, чёрная смородина, лимон",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-ewxjqyhnas-KxyX9ViuPXeJS-x5EoDbT.jpg"
+  },
+  {
+    "name": "Gingerbread Egg Nog",
+    "description": "Светлый ром, имбирный пряник, сливки, белок, желток",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-lymdwk-g-o-np-vppdlrq-TeI_0gDjPtYs4lLJyAfPV.jpg"
+  },
+  {
+    "name": "New York Twist",
+    "description": "Бурбон, лимон, портвейн",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-lymdwk-g-o-lfvwyorsaa-EzAVxNh0UgknTD25J-z9M.jpg"
+  },
+  {
+    "name": "Wabi Sour",
+    "description": "Ром, ананас, груша, лаванда",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-fyvyfzcoid-xx-evgfszs-mz78cY_v07u-IjqE4j2V5.jpg"
+  },
+  {
+    "name": "Фисташковый коллинз",
+    "description": "джин, фисташка, лимон, содовая",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-covxoxqycl-oeacAm8JCqxt8gLm4lg8V.jpg"
+  },
+  {
+    "name": "Грейпфрутовый Май Тай",
+    "description": "Три вида рома, цитрусовый ликёр, амаретто, грейпфрут, лайм",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-cqvayckyys-u638DCtVeTCfRR_0CaZ1Q.jpg"
+  },
+  {
+    "name": "Indigo Collins",
+    "description": "Джин, чёрная смородина, фиалка, лимон, содовая",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-lymdwk-g-o-ue-ihrfwmv-7MCgc61iM5Ot1Of2ED6YR.jpg"
+  },
+  {
+    "name": "Банановая пинаколада",
+    "description": "ром, персик, банан, сливки, лайм",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-vpxitfkrtr-pABFWBbF9Q5SDsmnANjrV.jpg"
+  },
+  {
+    "name": "Лавандовый Коллинз",
+    "description": "светлый ром, лавандовый кордиал, содовая",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-vdkozozwxq-vjpkmo5nlGNCZxxWAq15x.jpg"
+  },
+  {
+    "name": "Christmas Spritz",
+    "description": "Царская настойка, игристое вино, малина, лимон, ревень, розмарин",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-lymdwk-g-o-migzlkedmm-fSeia-0nXuylQcqaJ3dTO.jpg"
+  },
+  {
+    "name": "Natsu Spritz",
+    "description": "Арарат абрикос, манго, бузина, яблоко",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-fyvyfzcoid-tppbzps-yg-GQ4tYRAedYvIe1Lj4CMTm.jpg"
+  },
+  {
+    "name": "Спритц",
+    "description": "чёрная смородина / миндаль / цитрусы /апероль /ежевика / клубника / банан / маракуйя / вишня, игристое",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-tnwhrljgfl-9Mqi2kaaoYkjABBHA6LWm.jpg"
+  },
+  {
+    "name": "Мартини Фиеро & Тоник",
+    "description": "Martini Fiero, тоник",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-craasvufz--QNfSDlaESscEbQZ5Ke4C2.jpg"
+  },
+  {
+    "name": "Джин Бэзил Смэш",
+    "description": "джин, базилик, лимон, белок",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei--oux-vlgea-5NAVf6KQZM0WoaeT-a03T.jpg"
+  },
+  {
+    "name": "Yukidoke Gimlet",
+    "description": "Царская малиновая настойка, персик, роза",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-fyvyfzcoid-urhqjiksfs-sYRouuefwItjwhX3THAL8.jpg"
+  },
+  {
+    "name": "Панда Гимлет",
+    "description": "грейпфрутовая настойка, алоэ, базилик, лимон",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-ainywbrdow-n_E--Hg70_vrCrg2yhsBz.jpg"
+  },
+  {
+    "name": "Dattebayo",
+    "description": "Царская грейпфрутовая настойка, ликёры апероль и амаретто, лимон",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-fyvyfzcoid-ouprhfyigx-a8cGtxwY1qsWBRQNQ9Lol.jpg"
+  },
+  {
+    "name": "Tequila Sunrise",
+    "description": "текила, апельсин, гранат",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/bird-fubo-fyvyfzcoid-wftyrfzkgd-OWzlzd5n2fhc8SHHtQpXc.jpg"
+  },
+  {
+    "name": "Адвокат 4х40",
+    "description": "джин, ликёр Advocate, персик, манго",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-swskketozx-7EzalnnHFINmMt6sSq7XS.jpg"
+  },
+  {
+    "name": "Ханами 4х40",
+    "description": "светлый Ром, ликёр Cherry Brandy, ликёр Triple Sec, лимон",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/bird-fubo-zhvdidnxei-uxdvbb--iu-GvYZ7qJd57xP_rJPrKUMC.jpg"
+  }
+]

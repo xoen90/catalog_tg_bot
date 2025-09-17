@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Hot Apricot",
+    "description": "Абрикос, клён, яблоко",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-zzzmlf-qcc-54tQLqviU6lvQQQr-nW-g.jpg"
+  },
+  {
+    "name": "Blackberry Julep",
+    "description": "Черноплодная рябина, ежевика, бузина, лайм",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-ezlzlqpulr-5Xv1D_sbzzb11cXH4JAJT.jpg"
+  },
+  {
+    "name": "Peach Margarita",
+    "description": "Персик, тыква, пряности",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-ttjrdsnhhy-ehYQVlWA89XCVvJ8TnCdH.jpg"
+  },
+  {
+    "name": "Sweet Pear",
+    "description": "Груша, анис",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-wpzvsvgjbq-LUwygkml3FRdgjz6TT5wt.jpg"
+  },
+  {
+    "name": "Autumn Collins",
+    "description": "Персик, облепиха, имбирь, содовая",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-ks-cukqrdp-PF0i1Q2_VmL7-S1UzBnXA.jpg"
+  },
+  {
+    "name": "Spicy Mango",
+    "description": "Манго, хурма, пряности",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-rw--swpntz-6NA7oIDEGLDqKu6f6fuR3.jpg"
+  },
+  {
+    "name": "Ягодка",
+    "description": "Царская смородиновая настойка, домашняя смородиновая содовая",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-estqeyhmdx-4ukMcaDNGVx3ieFhakEpX.jpg"
+  },
+  {
+    "name": "Мальвина",
+    "description": "Царская малиновая настойка, домашняя содовая малина-яблоко",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-fsozvtxxgu-kLQHIumwiB-NzlP12K-Bd.jpg"
+  },
+  {
+    "name": "Южанка",
+    "description": "Царская ванильная настойка, домашняя содовая ананас-маракуйя",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-jwuhbsxear-oWhewdljp63CB0oiX_loi.jpg"
+  },
+  {
+    "name": "Колокольчик",
+    "description": "Лимончелло, домашняя цитрусовая содовая",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-jueuoe-jze-sjYSCx1sBOtO7YQNMHbiF.jpg"
+  },
+  {
+    "name": "Домашнее игристое",
+    "description": "",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-yvsmcaul-x-qrnfzwskiw-9Nsx_fKSUws-g60LU15L3.jpg"
+  }
+]

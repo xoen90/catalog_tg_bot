@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Завтрак с беконом",
+    "description": "скрамбл, бекон, красная фасоль, огурцы, томаты, сливочный сыр, деревенский хлеб доступен для заказа до 16:00 при заказе после 16:00 +50₽ к стоимости",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-xrgdff-sls-qyil-lspyn-xL_oASJiaubG6PGkmw2ZP.jpg"
+  },
+  {
+    "name": "Завтрак с сосисками",
+    "description": "скрамбл, сосиски, красная фасоль, огурцы, томаты, сливочный сыр, ржаной хлеб доступен для заказа до 16:00 при заказе после 16:00 +50₽ к стоимости",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-xrgdff-sls-jfvtp-vutp-k69ni2UgiVsOVihfuP6BY.jpg"
+  },
+  {
+    "name": "Рисовая каша с бананом и карамелью",
+    "description": "на молоке доступно для заказа до 16:00 при заказе после 16:00 +50₽ к стоимости",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-xrgdff-sls-thjad--net-HdGJ6g2MQ414aeyAmgoPq.jpg"
+  },
+  {
+    "name": "Панкейки с шоколадным топпингом и бананом",
+    "description": "украшается ягодами голубики и свежей мятой доступно для заказа до 16:00 при заказе после 16:00 +50₽ к стоимости",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-xrgdff-sls-ouwrkigzwj-L8rkDZFZJe5qxUmzxJxQR.jpg"
+  },
+  {
+    "name": "Панкейки с лососем",
+    "description": "с творожным сыром, заправкой из укропа, с мёдом и зернистой горчицей доступно для заказа до 16:00 при заказе после 16:00 +50₽ к стоимости",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-xrgdff-sls-ifghdyzwxw-Zi5-nAzqQs4Wm9hjw4emZ.jpg"
+  }
+]

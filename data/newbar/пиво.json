@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Bakalar",
+    "description": "Чехия, безалкогольное фильтрованное пиво",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-ktncsluiwd-xNNuGb1Gy783IPPlcfPK0.jpg"
+  },
+  {
+    "name": "Eisburg",
+    "description": "Россия, непастеризованное фильтрованное светлое, 4,5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-dpfctnfj-n-qz_g-0_MtUKYcn8f48yla.jpg"
+  },
+  {
+    "name": "Чепецкое Premium",
+    "description": "Россия, светлое фильтрованное непастеризованное, 4%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh---yhbcsyre-hx0DG6pdjtWDoCblnn4OG.jpg"
+  },
+  {
+    "name": "Franziskaner Weissbier",
+    "description": "Россия, светлое нефильтрованное пастеризованное, 5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-v-cr-mofka-L-PBN3DMKHUv0dm6_5GoH.jpg"
+  },
+  {
+    "name": "Weizenfeld",
+    "description": "Россия, пастеризованное нефильтрованное светлое, 4,5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh--secbaxzhm-p1hfVWckEo-NWDUp9_w-m.jpg"
+  },
+  {
+    "name": "El Capulco",
+    "description": "Россия, светлое фильтрованное пастеризованное 4,5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-krjgjcvkgj-iXi5QL7BmMj6mhn67Bqxl.jpg"
+  },
+  {
+    "name": "Васька светлое",
+    "description": "Россия, светлое фильтрованное непастеризованное, 4%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-bzniuckgif-G1rd9Aw8SPLGf2glgE1Cv.jpg"
+  },
+  {
+    "name": "Флюгер",
+    "description": "Россия, светлый лагер, 4,7%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-dmahdw-nuo-3KfzGch2yHcxStXquEAxZ.jpg"
+  },
+  {
+    "name": "Corona Extra",
+    "description": "Мексика, светлый лагер, 5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-ulguicxsho-R0sOiLldLFKSLSp1Dam0I.jpg"
+  },
+  {
+    "name": "Баварский Дункель",
+    "description": "Россия, непастеризованное нефильтрованное тёмное, 5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-ialwtbctfg-KIYOwl4Hepr_AzgmmakiF.jpg"
+  },
+  {
+    "name": "JAWS Oatmeal Stout",
+    "description": "Россия, стаут, 5,2%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-oxafavgkzz-xRUPA-ZzfxxjTbtd8916C.jpg"
+  },
+  {
+    "name": "JAWS Атомная прачечная",
+    "description": "Россия, IPA, 7,0%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-c-janixbau-x_owX7CwKEciwSfRAKNmB.jpg"
+  },
+  {
+    "name": "JAWS Jazz&Juice",
+    "description": "Россия, IPA, 6,5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-evyvq-isys-cqBFgEpEI7U1s3m-Q5R8B.jpg"
+  },
+  {
+    "name": "JAWS Red Widow",
+    "description": "Россия, непастеризованный нефильтрованный вишнёвый эль, 7%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-fbumlclt-f-QuF-WkMd4oU2E9Q9ZsTDF.jpg"
+  },
+  {
+    "name": "JAWS Nitro Stout",
+    "description": "Россия, непастеризованное фильтрованное тёмное, 6%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-hnxfhyqaox-1jspfp5eK_fFWzX3rrWRA.jpg"
+  },
+  {
+    "name": "Banana Kraken",
+    "description": "Россия, эль, 4,5%",
+    "photo": "https://static.foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-xzcikhgieg-KhZdHZUij9JqMy1b_SyzO.jpg"
+  },
+  {
+    "name": "Василеостровская пивоварня",
+    "description": "Яблочный и грушевый сидры, а также вишнёвый, чёрносмородиновый, малиновый, ананасовый, грейпфрутовый, мандариновый и дынный эли",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-pftcyqzeng-N7ILleupnmzrj-WqEnopx.jpg"
+  },
+  {
+    "name": "Black Cat Milk Stout",
+    "description": "Россия, непастеризованное нефильтрованное, молочный стаут, 5%",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-cexkidxvgt-bi3hSZCODTEo58WZfyEth.jpg"
+  },
+  {
+    "name": "Cider Bullevie",
+    "description": "Вкусы в ассортименте: – Rustiq (традиционный яблочный сидр) – полусухой с добавлением сока граната – полусладкий с добавлением сока ягод – полусладк...",
+    "photo": "https://foodeon.com/assets/uploaded-media/product-media/novyj-bar-cuvs-npalfurtqh-bfofhvpcvo-6c6ABguC9zaFV3-3Vdgx2.jpg"
+  }
+]
